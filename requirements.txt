@@ -1,0 +1,8 @@
+torch>=2.2.0
+torchvision
+transformers>=4.39.0
+accelerate
+opencv-python
+numpy>=1.26.0
+pillow
+scipy
